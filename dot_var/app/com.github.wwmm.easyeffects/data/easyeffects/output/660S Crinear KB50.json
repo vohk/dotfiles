@@ -4,7 +4,8 @@
         "equalizer#0": {
             "balance": 0.0,
             "bypass": false,
-            "input-gain": -16.0,
+            "decramp": "Off",
+            "input-gain": -13.0,
             "left": {
                 "band0": {
                     "frequency": 20.0,
