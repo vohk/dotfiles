@@ -1,0 +1,10 @@
+# mpv Flatpak: generated/private data and unused assets.
+.var/app/io.mpv.Mpv/config/mpv/cache
+.var/app/io.mpv.Mpv/config/mpv/cache/**
+.var/app/io.mpv.Mpv/config/mpv/backups
+.var/app/io.mpv.Mpv/config/mpv/backups/**
+.var/app/io.mpv.Mpv/config/mpv/script-opts/memo-history.log
+.var/app/io.mpv.Mpv/config/mpv/shaders
+.var/app/io.mpv.Mpv/config/mpv/shaders/**
+.var/app/io.mpv.Mpv/config/mpv/scripts/uosc/bin/ziggy-darwin
+.var/app/io.mpv.Mpv/config/mpv/scripts/uosc/bin/ziggy-windows.exe
