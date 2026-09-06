@@ -7,7 +7,6 @@ set -gx EDITOR hx
 set -gx SSH_AUTH_SOCK ~/.1password/agent.sock
 
 fish_add_path -g ~/.npm-global/bin
-fish_add_path -g ~/.opencode/bin
 
 function y
     set tmp (mktemp -t "yazi-cwd.XXXXXX")

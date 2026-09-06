@@ -7,6 +7,14 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+    "anthropic_retention": true
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
   "project_panel": {
     "dock": "left"
   },
@@ -53,6 +61,6 @@
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "Kanagawa Wave"
+    "dark": "Kanagawa Dragon"
   }
 }
